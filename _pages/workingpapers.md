@@ -16,7 +16,7 @@ author_profile: true
 
 **The Tax Elasticity of Turnover: Theory and Evidence from Italy’s Preferential Self-employment Regime**.  <br/>
 <small>[ <a href="#/" onclick="visib('bunching')">Abstract</a>  | [**New Draft** - December 2026][Turnover Elasticity] ]</small> <br/>
-<small> A previous draft titled "Estimating the Elasticity of Turnover from Bunching: Preferential Tax Regimes for Solo Self-employed in Italy" was awarded the [SIEP Prize 2023](http://www.siepweb.it/siep/wp/en/premio-siep/).</small>
+<small> A previous draft titled "Estimating the Elasticity of Turnover from Bunching: Preferential Tax Regimes for Solo Self-employed in Italy" was awarded the [SIEP Prize](http://www.siepweb.it/siep/wp/en/premio-siep/).</small>
 
 <div id="bunching" style="display: none; text-align: justify; line-height: 1.2" ><small>
 This paper investigates how solo self-employed adjust turnover around the eligibility threshold of the preferential turnover tax regime in Italy, an alternative to the ordinary profit-based regime. Combining a new theoretical framework with bunching responses in 2019 among professionals, business intermediaries, and other service activities, I estimate turnover tax elasticities between 0.049 and 0.095. Holding these elasticities fixed, about one third of the turnover response is explained by tax incentives, two thirds by compliance costs. For professionals, turnover responses reduced tax payments per buncher by 42\%, with estimated government revenue losses of \euro 123 million in 2019.
