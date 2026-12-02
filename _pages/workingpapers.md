@@ -25,7 +25,7 @@ This paper investigates how solo self-employed adjust turnover around the eligib
 [Turnover Elasticity]:{{ site.baseurl }}{% link assets/turnover_tax_elasticity_december2026.pdf %} 
 
 **The Wage and Mobility Effects of Remote Work**  <br/> 
-joint with Laura Khoury (University Paris Dauphine-PSL)   <br/>
+<small> joint with Laura Khoury (University Paris Dauphine-PSL) <small>  <br/>
 <small>[ <a href="#/" onclick="visib('wfh')">Abstract</a> | [**New** - February 2026][wfh] ]</small>
 
 <div id="wfh" style="display: none; text-align: justify; line-height: 1.2" ><small>
@@ -47,7 +47,7 @@ This paper develops a theory of optimal public good provision and taxation when 
 # <center> Work in Progress </center>
 
 
-Big-box Stores, Local Employment and City Shape  <br/> (joint with L. Khoury (University Paris Dauphine-PSL) and A. Lapierre (University Paris Dauphine-PSL)) <br/>
+Big-box Stores, Local Employment and City Shape  <br/> <small> joint with L. Khoury (University Paris Dauphine-PSL) and A. Lapierre (University Paris Dauphine-PSL) <small> <br/>
 
 A Criterion to Evaluate Social Welfare when Risk Preferences are Heterogeneous.  <br/>
 
