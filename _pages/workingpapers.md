@@ -16,7 +16,7 @@ author_profile: true
 
 **Estimating the Elasticity of Turnover from Bunching: Preferential Tax Regimes for Solo Self-employed in Italy**.  <br/>
 [SIEP Prize 2023](http://www.siepweb.it/siep/wp/en/premio-siep/)  <br/>
-<small>[ <a href="#/" onclick="visib('bunching')">Abstract</a>  | [Draft][Turnover Elasticity] ]</small>
+<small>[ <a href="#/" onclick="visib('bunching')">Abstract</a>  | [**New Draft** - December 2026][Turnover Elasticity] ]</small>
 
 
 <div id="bunching" style="display: none; text-align: justify; line-height: 1.2" ><small>
