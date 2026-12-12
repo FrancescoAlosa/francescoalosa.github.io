@@ -18,10 +18,10 @@ I am also a member of the Uppsala Center for Fiscal Studies (UCFS), hosted at Up
 
 **Research areas**: public and labour economics, with both theoretical and empirical work.
 
-<small>
+
 Contact details:<br/>
 Department of Economics, ISEG - University of Lisbon   <br/>
-20 Rua Miguel Lupi, 1200-109 Lisbon  <br/>
-Email: francesco.alosa@iseg.ulisboa.pt <small> <br/> 
+20 Rua Miguel Lupi, 1249-078 Lisbon  <br/>
+Email: francesco.alosa@iseg.ulisboa.pt  <br/> 
 
 
